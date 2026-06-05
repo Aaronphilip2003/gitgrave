@@ -1,0 +1,5 @@
+gitgravevenv/
+.env
+.env.example
+__pycache__/
+*.pyc

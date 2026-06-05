@@ -1,0 +1,7 @@
+fastapi
+pydantic-settings
+uvicorn[standard]
+httpx
+itsdangerous
+python-dotenv
+python-multipart
